@@ -18,17 +18,22 @@ https://dck1-ac-live.cdn.indazn.com/out/v1/814bffb9b389f652/d65feac5647949e6b45b
 #KODIPROP:inputstream.adaptive.license_key=5cc957744c8d54cab6d6d3830ee6ce9d:d8904ac92bc5e2a1c8cd09c8d6d4ebef
 https://dck1-ac-live.cdn.indazn.com/out/v1/761f422bb93edb7b/0cf5812849ff4abeaeb28708ae2a63a8/index.mpd?start=2026-12-27T00:00:00|dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvb3V0L3YxLzc2MWY0MjJiYjkzZWRiN2IvMGRkOWNlZWM4N2I3NGQ0YjhiYjY3NTg3NjcyN2ExYjUiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6WyIzOTYzNTYiXSwic3NpZCI6IjEwODM5MDk4IiwicHJvdG8iOiJkYXNoIiwiaW50c2lnIjoiNmo1N2U1TVAxdENxYmZBaW9oaUFaRDNpaUJJYkRWRldOM0xkeFBjcGhvVSIsImlhdCI6MTc5ODM2NzEwNiwiZXhwIjoxNzk4NDUzNTA2fQ.5J8TuWJ5TWbpep6oLxreKdw84Q90jIj2MK387lPtq7E
 
-#EXTINF:-1 group-title="TECHY KULDEEP CRICKET" tvg-logo="https://img001-eu-mo-prd.delivery.skycdp.com/select/logo?entityId=8800573917753836117&width=1000&height=100&rule=Stations%20-%20light", SKY SPORTS CRICKET HD
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img001-eu-mo-prd.delivery.skycdp.com/select/logo?entityId=8800573917753836117&width=1000&height=100&rule=Stations%20-%20light", SKY SPORTS CRICKET HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1116ab45467e2be23fc4ab13ee7fa7d5:85ec03ed45e8e4397d25e34ef8737c0e
 https://g006-lin-gb-cmaf-prd-ak.pcdn05.cssott02.com/v~a-0-0_e~1798457279_s~aa127357-b148-41d5-ad56-032b74c95298_u~53bc58aa9d8ca3ddec646f0809ff6499eb746c7f6ad90194c19c4b3ade844d69_l~70_x~3c239e9f5264448cd7550b43828ad90e68d494a98ae6140e7f29db1627c02c4d/nowgblin2/Content/CMAF_CTR_H1/Live/channel(LCJi0Vs5XBk4mjgVaIYfmH0z)/master.mpd
 
-#EXTINF:-1 group-title="TECHY KULDEEP CRICKET" tvg-logo="https://img001-eu-mo-prd.delivery.skycdp.com/select/logo?entityId=7023540979985581117&width=600&height=100&rule=Stations%20-%20light", SKY SPORTS MAIN EVENT UHD
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img001-eu-mo-prd.delivery.skycdp.com/select/logo?entityId=7023540979985581117&width=600&height=100&rule=Stations%20-%20light", SKY SPORTS MAIN EVENT UHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=111cc50505e77fb66e96a3f39fdd7a0c:21b9f4537cccd523484f9dae3c45d7ff,111c7e0988404e750214bc3168c3572e:986a5f2a25c8c64433731cc1a17e330c
 https://g006-lin-gb-cmaf-prd-ak.pcdn05.cssott02.com/v~a-0-0_e~1798457220_s~1ee942ea-fdd2-4521-abef-9c57b63b005e_u~53bc58aa9d8ca3ddec646f0809ff6499eb746c7f6ad90194c19c4b3ade844d69_l~70_x~11db2ac70d533f263995bb049741f734343f39b2f47befa0d315411750667130/nowgblin2/Content/CMAF_CTR_D1/Live/channel(cIcNcwTROc5YjYjSp5XklYDU)/master.mpd
 
-#EXTINF:-1 group-title="TECHY KULDEEP CRICKET" tvg-logo="https://img001-eu-mo-prd.delivery.skycdp.com/select/logo?entityId=7023540979985581117&width=600&height=100&rule=Stations%20-%20light", SKY SPORTS MAIN EVENT UHD
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img.dge-prod.dicelaboratory.com/AUTOx150/2025/11/19210717-yocmmcgiiwqmwpip.png", SKY SPORTS 1 4K UHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d5410dafd5c9478eb39baa2f71e33e36:bb9781bde48b4a239732603a76e9574b,5c6a56138328472cb8fe369403797a7a:ef5e69650f64408f8eb4eb6ac2308a0d,a117c83b78d840bd9835c646f2de07b5:61a14ccb9b2740a9bd8bd02ab62baa7f,94583fcaced14c3f887b6aaedba1c9e5:3722b34b06fe46178a56ba9189222033
 https://dice-live-oc.akamaized.net/hdntl=exp=1798429958~acl=*dash%2flive%2f2093674%2f302359-342678%2f*!*dash%2flive%2f2093674-b%2f302359-342678-b%2f*!%2fv1%2fdashsegment%2f*~id=2c3a762b-dcb2-4e16-8126-e38b48dc3039~data=hdntl,dWlkPTMyNzY4MnxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xMTguMTQ4LjE1NS40NiZleHA9MTc5ODQyOTk2OSZlaWQ9MzAyMzU5JmNpZD1kY2Uuc2t5bnomb2lkPTMxOCZ0eXBlPUxJVkUmZGFwPTA~hmac=a4c4b2204d62bd8d924d55346366aca7b20c86f8a5d5fcf98aadc9e69d56f088/dash/live/2093674/302359-342678/manifest-d.mpd
+
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img.dge-prod.dicelaboratory.com/AUTOx150/2022/07/19161511-tqw32kvh47lami06.png", SKY SPORTS 1 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=45208b62fea44bcaaf39a5db611527fc:c3c2889706824175b123f6eca0a55cf3
+https://dice-live-oc.akamaized.net/hdntl=exp=1798439256~acl=%2fdash%2flive%2f2093665%2f219027-342661%2f*~id=967c1f42-a1c8-4f71-85ac-a5fa689282a0~data=hdntl,aXA9NjIuOTMuMTY0LjIzMiZleHA9MTc5ODM1Mjg3MCZzcmM9ZHZlLXBsYXllciZlaWQ9MTA3NDIxMSZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD0zMjc2ODJ8ZGNlLnNreW56JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=e590b657cef765384558c77ed302c6d2ef1d5bf093aa30cbb94692d1ee79d98d/dash/live/2093665/219027-342661/manifest-d.mpd
