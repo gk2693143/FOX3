@@ -1,12 +1,18 @@
 #EXTM3U x-tvg-url="https://fhux.short.gy/epg.xml.gz"
 
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://www.foxtel.com.au/content/dam/foxtel/shared/channel/FS1/FS1_290x170.png", FOX CRICKET 4K
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Edg/151.0.0.0
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fc0ebfa858365ea2b0404415152778aa:07045e43380919a1ae0bfe5c6f5ba1c5,0638aa7b28875881815048b328d5a208:796efcddfd824b31c4fab2246ca6d877,170b9c2e8d8056a884c240ced2b83593:c7cc60c37b810f16e1cb0f40e03f5335,8c9a711a17905656b9526893a3bff3dd:11d820309836f2a2f7a4feb785faf2c9
+https://dck1-ac-live.cdn.indazn.com/out/v1/814bffb9b389f652/95acc7bea6694238b9805636905dd631/index.mpd?start=2026-12-27T00:00:00|dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvb3V0L3YxLzgxNGJmZmI5YjM4OWY2NTIvOTVhY2M3YmVhNjY5NDIzOGI5ODA1NjM2OTA1ZGQ2MzEiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6WyIzOTYzNTYiXSwic3NpZCI6IjEwODM5MDk4IiwicHJvdG8iOiJkYXNoIiwiaW50c2lnIjoiZ0pQUnFFWVN5Y056QVJBYS02Sm5tbEhYSUxnR01SZnc0by1DdmFQZGFVRSIsImlhdCI6MTc5ODM0Mjk2MCwiZXhwIjoxNzk4NDI5MzYwfQ.exxsquuf1_V_HkWEiyOV_XRKZS5DrLee4-7E1OLbAmI
+
 #EXTINF:-1 group-title="CRICKET" tvg-logo="https://www.foxtel.com.au/content/dam/foxtel/shared/channel/FS1/FS1_290x170.png", FOX SPORTS 501 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Edg/151.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=01c9bbf8137e58378a5ead514998a7b4:fb01e61809e80e5e93a889cd31daab22
 https://dck1-ac-live.cdn.indazn.com/out/v1/814bffb9b389f652/d65feac5647949e6b45b2674d4715398/index.mpd?start=2026-12-27T00:00:00|dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvb3V0L3YxLzgxNGJmZmI5YjM4OWY2NTIvZDY1ZmVhYzU2NDc5NDllNmI0NWIyNjc0ZDQ3MTUzOTgiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6WyIzOTYzNTYiXSwic3NpZCI6IjEwODM5MDk4IiwicHJvdG8iOiJkYXNoIiwiaW50c2lnIjoiNmo1N2U1TVAxdENxYmZBaW9oaUFaRDNpaUJJYkRWRldOM0xkeFBjcGhvVSIsImlhdCI6MTc5ODM0MzY4NywiZXhwIjoxNzk4NDMwMDg3fQ.CgsagevfAwPGjNK31A7p4M50iqQ6ygEs0ZWKSTOIaKk
 
-#EXTINF:-1 group-title="TECHY KULDEEP CRICKET" tvg-logo="https://www.foxtel.com.au/content/dam/foxtel/shared/channel/FSP/FSP_290x170.png", FOX SPORTS 505
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://www.foxtel.com.au/content/dam/foxtel/shared/channel/FSP/FSP_290x170.png", FOX SPORTS 505
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Edg/151.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5cc957744c8d54cab6d6d3830ee6ce9d:d8904ac92bc5e2a1c8cd09c8d6d4ebef
