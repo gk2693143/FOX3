@@ -43,11 +43,6 @@ https://dice-live-oc.akamaized.net/hdntl=exp=1798429958~acl=*dash%2flive%2f20936
 #KODIPROP:inputstream.adaptive.license_key=45208b62fea44bcaaf39a5db611527fc:c3c2889706824175b123f6eca0a55cf3
 https://dice-live-oc.akamaized.net/hdntl=exp=1798439256~acl=%2fdash%2flive%2f2093665%2f219027-342661%2f*~id=967c1f42-a1c8-4f71-85ac-a5fa689282a0~data=hdntl,aXA9NjIuOTMuMTY0LjIzMiZleHA9MTc5ODM1Mjg3MCZzcmM9ZHZlLXBsYXllciZlaWQ9MTA3NDIxMSZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD0zMjc2ODJ8ZGNlLnNreW56JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=e590b657cef765384558c77ed302c6d2ef1d5bf093aa30cbb94692d1ee79d98d/dash/live/2093665/219027-342661/manifest-d.mpd
 
-#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img.dge-prod.dicelaboratory.com/AUTOx150/2022/07/19161511-tqw32kvh47lami06.png", ESPN 1  1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0c1addbb02a0471f8771728221f0bd7b:8098105c45054e41b6e4377abe08d92a
-https://dice-live-oc.akamaized.net/hdntl=exp=1798472208~acl=*cmaf%2flive%2f2108125%2f219029-342666%2f*!*cmaf%2flive%2f2108125-b%2f219029-342666-b%2f*!%2fv1%2fmanifest%2f*!%2fv1%2fsegment%2f*~id=48d864d0-c629-4665-8f4e-916f5f1de962~data=hdntl,dWlkPTMyNzY4MnxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xMTguMTQ4LjE1MC42NSZleHA9MTc5ODQ3MjIxOCZlaWQ9MjE5MDI5JmNpZD1kY2Uuc2t5bnomb2lkPTMxOCZ0eXBlPUxJVkUmZGFwPTA~hmac=74773ad9d3d298e467ab43228d5cc93ebe5ed7b051ca82d05503bb38b7ec7c23/cmaf/live/2108125/219029-342666/playlist-d.m3u8
-
 #EXTINF:-1 group-title="CRICKET" tvg-logo="https://img.dge-prod.dicelaboratory.com/AUTOx150/2022/07/19161511-tqw32kvh47lami06.png", ESPN 1 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2597a74e64e54fd8bb23700049b38f2d:f297e609a5e84456907d192a3d6e2847
