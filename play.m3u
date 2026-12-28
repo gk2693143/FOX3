@@ -28,7 +28,7 @@ https://g006-lin-gb-cmaf-prd-ak.pcdn05.cssott02.com/v~a-0-0_e~1798555131_s~b7f40
 #KODIPROP:inputstream.adaptive.license_key=111cc50505e77fb66e96a3f39fdd7a0c:21b9f4537cccd523484f9dae3c45d7ff,111c7e0988404e750214bc3168c3572e:986a5f2a25c8c64433731cc1a17e330c
 https://g006-lin-gb-cmaf-prd-ak.pcdn05.cssott02.com/v~a-0-0_e~1798457220_s~1ee942ea-fdd2-4521-abef-9c57b63b005e_u~53bc58aa9d8ca3ddec646f0809ff6499eb746c7f6ad90194c19c4b3ade844d69_l~70_x~11db2ac70d533f263995bb049741f734343f39b2f47befa0d315411750667130/nowgblin2/Content/CMAF_CTR_D1/Live/channel(cIcNcwTROc5YjYjSp5XklYDU)/master.mpd
 
-#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img001-eu-mo-prd.delivery.skycdp.com/select/logo?entityId=7023540979985581117&width=600&height=100&rule=Stations%20-%20light", SKY SPORTS TENNIS
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img001-eu-mo-prd.delivery.skycdp.com/select/logo?entityId=7023540979985581117&width=600&height=100&rule=Stations%20-%20light", SKY SPORTS TENNIS HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11161243a783d25d4cda3b254643360c:96e8fbc6ec325dfdea88ae5f6e3cd7b5
 https://g006-lin-gb-cmaf-prd-ak.pcdn05.cssott02.com/v~a-0-0_e~1798462630_s~183a0ce9-ad29-47fb-a51b-940a41bdd173_u~53bc58aa9d8ca3ddec646f0809ff6499eb746c7f6ad90194c19c4b3ade844d69_l~70_x~6c9ee5c5452296e89d2846c852182e7edafe3f83d2b18e07f83c18e6007819e9/nowgblin2/Content/CMAF_CTR_H1/Live/channel(3eN2Umnp8N9_qVsuSB5oPPtC)/master.mpd
@@ -43,12 +43,12 @@ https://dice-live-oc.akamaized.net/hdntl=exp=1798429958~acl=*dash%2flive%2f20936
 #KODIPROP:inputstream.adaptive.license_key=45208b62fea44bcaaf39a5db611527fc:c3c2889706824175b123f6eca0a55cf3
 https://dice-live-oc.akamaized.net/hdntl=exp=1798439256~acl=%2fdash%2flive%2f2093665%2f219027-342661%2f*~id=967c1f42-a1c8-4f71-85ac-a5fa689282a0~data=hdntl,aXA9NjIuOTMuMTY0LjIzMiZleHA9MTc5ODM1Mjg3MCZzcmM9ZHZlLXBsYXllciZlaWQ9MTA3NDIxMSZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD0zMjc2ODJ8ZGNlLnNreW56JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=e590b657cef765384558c77ed302c6d2ef1d5bf093aa30cbb94692d1ee79d98d/dash/live/2093665/219027-342661/manifest-d.mpd
 
-#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img.dge-prod.dicelaboratory.com/AUTOx150/2022/07/19161511-tqw32kvh47lami06.png", ESPN 1 
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img.dge-prod.dicelaboratory.com/AUTOx150/2022/07/19162534-j7mggnhimosxw9cj.png", ESPN 1 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2597a74e64e54fd8bb23700049b38f2d:f297e609a5e84456907d192a3d6e2847
 https://dice-live-oc.akamaized.net/hdntl=exp=1798458234~acl=*dash%2flive%2f2093661%2f219038-342657%2f*!*dash%2flive%2f2093661-b%2f219038-342657-b%2f*~id=1a30e64d-46cd-48c5-911c-893b9e94c4d5~data=hdntl,dWlkPTMyNzY4MnxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xMzkuMTgwLjEwOS4xMjImZXhwPTE3OTg0NTgyNDQmZWlkPTIxOTAzOCZjaWQ9ZGNlLnNreW56Jm9pZD0zMTgmdHlwZT1MSVZFJmRhcD0w~hmac=1e5ff96ffd4ba0913981bf1478757858c980d918e20e1c0a91fc1b641a7f8570/dash/live/2093661/219038-342657/manifest-d.mpd
 
-#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img.dge-prod.dicelaboratory.com/AUTOx150/2022/07/19161511-tqw32kvh47lami06.png", ESPN 2
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://img.dge-prod.dicelaboratory.com/AUTOx150/2022/07/19162616-appswwe7rsgsllkx.png", ESPN 2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a6b91fe32f9b4acdb8bdf91d052024aa:a3a138c6a4514d01becbea564ad90bba
 https://dice-live-oc.akamaized.net/hdntl=exp=1798458340~acl=*dash%2flive%2f2093663%2f219039-342658%2f*!*dash%2flive%2f2093663-b%2f219039-342658-b%2f*~id=202e1087-2c8c-4758-9514-b5b34770820b~data=hdntl,dWlkPTMyNzY4MnxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xMzkuMTgwLjEwOS4xMjImZXhwPTE3OTg0NTgzNjkmZWlkPTIxOTAzOSZjaWQ9ZGNlLnNreW56Jm9pZD0zMTgmdHlwZT1MSVZFJmRhcD0w~hmac=e733e6156e0c4ba8a0849d2431201363a77c3486c0771c6ab33ca351415d5526/dash/live/2093663/219039-342658/manifest-d.mpd
